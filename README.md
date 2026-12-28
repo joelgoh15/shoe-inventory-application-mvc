@@ -1,20 +1,27 @@
-## Introduction
-A shoe inventory application done in ASP.Net MVC5.
+## About
+<p>A shoe inventory application done in ASP.Net MVC5.</p>
 
-## Technical Details
-A project with an emphasis in ASP.Net MVC5 for C.R.U.D operations.
+<p>A project with an emphasis in ASP.Net MVC5 for C.R.U.D operations.</p>
 
-Technology stack and approach used:
+<p>
+    Technology stack and approach used:
     <ul>
-        <ul>
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>JavaScript</li>
-            <li>ASP.Net</li>
-            <li>MVC5</li>
-            <li>C#</li>
-            <li>Entity Framework</li>
-            <li>MSSQL Database</li>
-        </ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>ASP.Net</li>
+        <li>MVC5</li>
+        <li>C#</li>
+        <li>Entity Framework</li>
+        <li>MSSQL Database</li>
     </ul>
+</p>
+
+<p>
+  How to run application:
+  <ol>
+    <li>Microsoft Visual Studio 2022 IDE.</li>
+    <li>Double click "Portfolio5_1.sln" to open project.</li>
+    <li>Select "Start" button.</li>
+  </ol>
 </p>
